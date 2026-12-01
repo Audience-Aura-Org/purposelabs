@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "next build --webpack",
     "start": "next start",
     "extract": "node scripts/extract.js",
     "test": "node --test test/*.test.js",
@@ -24,5 +24,8 @@
   "devDependencies": {
     "cheerio": "^1.2.0",
     "playwright-core": "^1.65.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
   }
 }

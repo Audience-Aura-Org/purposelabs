@@ -10,7 +10,8 @@ const nextConfig = {
   // WordPress URLs end with "/", keep them identical for SEO and old links.
   trailingSlash: true,
   poweredByHeader: false,
-  images: { formats: ['image/avif', 'image/webp'] },
+  // NEXT_PUBLIC_IMAGES_UNOPTIMIZED=true serves original images (see lib/format.js).
+  images: { formats: ['image/avif', 'image/webp'], unoptimized: process.env.NEXT_PUBLIC_IMAGES_UNOPTIMIZED === 'true' },
   async redirects() {
     return [
       // www → primary host: 301, path, trailing slash and query string preserved
