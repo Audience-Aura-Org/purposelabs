@@ -659,3 +659,14 @@ a, button, summary, label, input, select, textarea, .chip, .calc-btn { touch-act
 
 /* empty cart: no "0" bubble */
 .cart-link__count[data-zero="true"] { display: none; }
+
+/* ---------- WhatsApp button ----------
+   Below the header/mobile menu (40) and cart drawer (80), above page content. */
+.wa-btn { position: fixed; right: calc(16px + env(safe-area-inset-right)); bottom: calc(16px + env(safe-area-inset-bottom)); z-index: 30; width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; background: #25d366; color: #fff; box-shadow: var(--shadow-2); transition: transform .2s var(--ease); }
+.wa-btn:hover { transform: scale(1.06); }
+.wa-btn:focus-visible { border-radius: 50%; }
+@media (max-width: 860px) {
+  /* clear the sticky Add to Cart bar */
+  body:has(.pdp__buy) .wa-btn { bottom: calc(112px + env(safe-area-inset-bottom)); }
+}
+@media print { .wa-btn { display: none; } }
