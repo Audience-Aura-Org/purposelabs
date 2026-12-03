@@ -7,6 +7,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import Enhancer from '@/components/Enhancer';
 import WhatsAppButton from '@/components/WhatsAppButton';
+import TawkChat from '@/components/TawkChat';
 import JsonLd from '@/components/JsonLd';
 import { organizationLd, websiteLd } from '@/lib/seo';
 
@@ -45,6 +46,7 @@ export default function RootLayout({ children }) {
           <main id="main">{children}</main>
           <Footer />
           <WhatsAppButton />
+          <TawkChat />
           <Enhancer />
         </CartProvider>
         <JsonLd data={[organizationLd(), websiteLd()]} />
